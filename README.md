@@ -68,3 +68,15 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+## 📂 How to Run Locally
+
+# Clone the repository
+git clone https://github.com/prachisharma017/mind-mate.git
+cd mind-mate
+
+# (If using Python)
+pip install -r requirements.txt
+
+# Run the app
+python app.py

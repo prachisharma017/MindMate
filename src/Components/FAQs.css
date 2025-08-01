@@ -1,0 +1,40 @@
+.faqs-container {
+    padding: 20px;
+    max-width: 800px;
+    margin: auto;
+    font-family: Arial, sans-serif;
+    color: #2E4973;
+  }
+  
+  .faqs-title {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: #2E4973;
+  }
+  
+  .faqs-list {
+    margin-top: 20px;
+  }
+  
+  .faq-item {
+    margin-bottom: 20px;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+  }
+  
+  .faq-question {
+    font-size: 18px;
+    font-weight: bold;
+    color: #2E4973;
+    margin-bottom: 5px;
+  }
+  
+  .faq-answer {
+    font-size: 16px;
+    color: #555;
+    line-height: 1.6;
+  }
+  
